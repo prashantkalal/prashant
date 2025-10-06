@@ -1,3 +1,4 @@
 Welcome to git practical session
 version 1 -added introduction section
 version2 -added list of topics
+Bug: the output is incoorrect!
